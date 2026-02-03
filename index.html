@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Teddy Day 🧸</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      overflow: hidden;
+    }
+
+    .slides {
+      display: flex;
+      width: 500vw;
+      height: 100vh;
+      transition: transform 0.6s ease;
+    }
+
+    .slide {
+      width: 100vw;
+      height: 100vh;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 25px;
+    }
+
+    .emoji {
+      font-size: 100px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.3rem;
+      margin-top: 10px;
+    }
+
+    .small {
+      font-size: 1.1rem;
+      opacity: 0.7;
+      margin-top: 18px;
+    }
+
+    /* Backgrounds */
+    .s1 { background: #fff1e8; }
+    .s2 { background: #fde2e4; }
+    .s3 { background: #fff5ec; }
+    .s4 { background: #f6e7df; }
+    .s5 { background: #f1dfd1; }
+
+  </style>
+</head>
+<body>
+
+<div class="slides" id="slides">
+
+  <!-- Slide 1 -->
+  <div class="slide s1">
+    <div class="emoji">🧸🤍</div>
+    <h1>Some things are made to stay.</h1>
+    <h2>Teddies are one of them.</h2>
+    <p class="small">Tap anywhere</p>
+  </div>
+
+  <!-- Slide 2 -->
+  <div class="slide s2">
+    <div class="emoji">🧸💗</div>
+    <h1>This is your place of comfort.</h1>
+    <p>No noise. No rush. Just calm.</p>
+  </div>
+
+  <!-- Slide 3 -->
+  <div class="slide s3">
+    <div class="emoji">🧸💌</div>
+    <h1>These are just for you.</h1>
+    <p>• I’m proud of you.</p>
+    <p>• You are the best boyfriend.</p>
+    <p>• I love you so much.</p>
+  </div>
+
+  <!-- Slide 4 -->
+  <div class="slide s4">
+    <div class="emoji">🧸🤍</div>
+    <h1>Whenever the world feels heavy,</h1>
+    <h2>come here.</h2>
+    <p>I love you so much.</p>
+    <p class="small">I am always yours.</p>
+  </div>
+
+  <!-- Slide 5 -->
+  <div class="slide s5">
+    <div class="emoji">🧸🫶</div>
+    <h1>Happy Teddy Day, baby 🧸🤍</h1>
+    <h2>You’re my comfort, always.</h2>
+  </div>
+
+</div>
+
+<script>
+  let current = 0;
+  const slides = document.getElementById("slides");
+
+  document.body.addEventListener("click", () => {
+    if (current < 4) {
+      current++;
+      slides.style.transform = `translateX(-${current * 100}vw)`;
+    }
+  });
+</script>
+
+</body>
+</html>
